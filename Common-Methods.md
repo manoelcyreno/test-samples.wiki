@@ -1,2 +1,2 @@
 # Liferay GS Selenium Commons Framework
-About the shared classes on "SeleniumCommonMethods" section, you can know this information, on this link: Existing Classes on lfrgs-selenium-commons
+About the shared classes on "SeleniumCommonMethods" section, you can know this information, on this link: [Existing Classes on lfrgs-selenium-commons](https://github.com/manoelcyreno/lfrgs-selenium-commons/wiki/Existing-Classes)
